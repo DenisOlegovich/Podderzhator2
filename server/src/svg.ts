@@ -89,6 +89,6 @@ export function buildSupportSvg(
     ${tspans}
   </text>
   <text x="400" y="440" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-        font-size="14" fill="#94a3b8">Поддержатор · с теплом</text>
+        font-size="14" fill="#94a3b8">Трыцтыц помогатор =) · с теплом</text>
 </svg>`
 }
